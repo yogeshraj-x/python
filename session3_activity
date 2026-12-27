@@ -1,0 +1,41 @@
+# TWO-NUMBER CALCULATOR, EXPRESSION TRACING,
+# AND AUGMENTED ASSIGNMENT OPERATORS
+
+print("-------- TWO-NUMBER CALCULATOR --------")
+
+num1 = 20
+num2 = 5
+
+print("Addition:", num1 + num2)
+print("Subtraction:", num1 - num2)
+print("Multiplication:", num1 * num2)
+print("Division:", num1 / num2)
+print("Floor Division:", num1 // num2)
+print("Modulus:", num1 % num2)
+print("Exponentiation:", num1 ** num2)
+
+
+print("\n-------- TRACE FIVE EXPRESSIONS --------")
+
+a = 10
+b = 3
+
+print("a + b =", a + b)
+print("a - b =", a - b)
+print("a * b =", a * b)
+print("a // b =", a // b)
+print("a % b =", a % b)
+
+
+print("\n-------- AUGMENTED ASSIGNMENT --------")
+
+value = 20
+
+value += 5
+print("After += 5:", value)
+
+value -= 3
+print("After -= 3:", value)
+
+value *= 2
+print("After *= 2:", value)
