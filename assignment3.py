@@ -1,5 +1,5 @@
-student_name = "Enter your name"
-register_number = "Enter your register number"
+student_name = "Yogesh raj M V"
+register_number = "1925260173"
 
 values = [
     100,
