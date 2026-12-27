@@ -1,0 +1,49 @@
+# MIXED EXPRESSIONS, SCHOLARSHIP ELIGIBILITY,
+# AND SUBJECT MEMBERSHIP
+
+print("-------- FIVE MIXED EXPRESSIONS --------")
+
+expression1 = 10 + 5 * 2
+expression2 = (20 - 8) / 4
+expression3 = 2 ** 3 + 6
+expression4 = 25 // 4 + 25 % 4
+expression5 = (15 + 5) * (10 - 6)
+
+print("Expression 1:", expression1)
+print("Expression 2:", expression2)
+print("Expression 3:", expression3)
+print("Expression 4:", expression4)
+print("Expression 5:", expression5)
+
+
+print("\n-------- SCHOLARSHIP ELIGIBILITY --------")
+
+marks = 85
+attendance = 90
+disciplinary_issue = False
+
+eligible = marks >= 80 and attendance >= 75 and not disciplinary_issue
+
+print("Marks:", marks)
+print("Attendance:", attendance)
+print("Disciplinary Issue:", disciplinary_issue)
+print("Scholarship Eligible:", eligible)
+
+if eligible:
+    print("Result: Eligible")
+else:
+    print("Result: Not Eligible")
+
+
+print("\n-------- SUBJECT MEMBERSHIP --------")
+
+subjects = ["Python", "DBMS", "Java", "Networks", "AI"]
+subject_to_check = "Python"
+
+print("Subjects:", subjects)
+print("Subject to check:", subject_to_check)
+
+if subject_to_check in subjects:
+    print("Subject is present in the list.")
+else:
+    print("Subject is not present in the list.")
