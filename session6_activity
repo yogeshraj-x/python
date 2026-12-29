@@ -1,0 +1,26 @@
+import math
+
+
+def factorial(n):
+    return math.factorial(n)
+
+
+numbers = [10, 20, 30, 40, 50]
+
+maximum = max(numbers)
+minimum = min(numbers)
+total = sum(numbers)
+average = total / len(numbers)
+length = len(numbers)
+
+print("Numbers:", numbers)
+print("Maximum:", maximum)
+print("Minimum:", minimum)
+print("Sum:", total)
+print("Average:", average)
+print("Length:", length)
+
+print("\nSquare root of 50:", math.sqrt(50))
+print("Factorial of 5:", math.factorial(5))
+print("Value of pi:", math.pi)
+print("Factorial using function:", factorial(5))
